@@ -1,0 +1,1 @@
+Following https://arxiv.org/pdf/2309.02920:   Gaussian prior on log10Mc with sigma = 0.2.
